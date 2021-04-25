@@ -1,14 +1,15 @@
 # DRAFT doc in progress, do not use yet
 
-FeatureHub now provides support for both client and server evaluated rollout strategies (flag variations). Breaking changes have been introduced to the following SDKs to support this:
-- Java-Core
-- Java-Jersey
-- Typescript Eventsource 
-- C# 
+FeatureHub now provides support for both client and server evaluated rollout strategies (flag variations). As such, breaking changes have been introduced to the following SDKs to support this:
+
+- Java-Android (2.x)
+- Java-Jersey (2.x)
+- Typescript Eventsource (2.x)
+- C# (2.x)
 
 _Go SDK is coming soon_ 
 
-New SDK versions require you to upgrade to the latest version (1.2.2) of the FeatureHub Party server (Includes FeatureHub Admin UI).
+New SDK versions require you to upgrade to the latest version (1.3.0) of the FeatureHub Party server (Includes FeatureHub Admin UI).
 
 This version is backward compatible with the previous versions of the SDKs. We do recommend to upgrade and update your code, however you can upgrade the FeatureHub Party server to the latest version and still use the older SDK versions.
 
@@ -84,7 +85,7 @@ Old way:
 
 New way: 
 ```typescript
-fhConfig.newContext().userKey('foo')__
+fhConfig.newContext().userKey('foo')
          .country(StrategyAttributeCountryName.NewZealand)
          .device(StrategyAttributeDeviceName.Browser)
          .build();
