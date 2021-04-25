@@ -24,7 +24,7 @@ Old way:
 
 ```typescript
 FEATUREHUB_APP_ENV_URL=http://localhost:8553/features/default/99d8bca3-4e10-4c58-a10c-509b31db3532/X8y3nRMTgtVS7Lsn8Oyk1ppT2Yeap7XGnKVZEjVDMd1XdeqtBAjE6BH4F6f91jXkdh2Sf2zk6PzHJSPa
-const featureHubEventSourceClient  = new FeatureHubEventSourceClient(process.env.FEATUREHUB_APP_ENV_URL);
+const featureHubEventSourceClient  = new FeatureHubEventSourceClient(FEATUREHUB_APP_ENV_URL);
 ```
 
 New way:
