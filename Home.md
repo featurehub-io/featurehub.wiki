@@ -1,1 +1,1 @@
-Welcome to the featurehub wiki!
+Welcome to the FeatureHub wiki!
