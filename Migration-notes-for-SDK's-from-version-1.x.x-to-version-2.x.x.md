@@ -1,5 +1,3 @@
-# DRAFT doc in progress, do not use yet
-
 FeatureHub now provides support for both client and server evaluated rollout strategies (flag variations). As such, breaking changes have been introduced to the following SDKs to support this:
 
 - Java-Android (2.x)
