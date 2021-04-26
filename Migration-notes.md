@@ -1,3 +1,5 @@
+# Migration notes for SDK's from version 1.x.x to version 2.x.x
+
 FeatureHub now provides support for both client and server evaluated rollout strategies (flag variations). As such, breaking changes have been introduced to the following SDKs to support this:
 
 - Java-Android (2.x)
