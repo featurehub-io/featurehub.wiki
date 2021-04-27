@@ -19,6 +19,9 @@ This version is backward compatible with the previous versions of the SDKs. We d
 - Your existing keys will be automatically converted to the "Server eval keys".  
   
 ## SDK's migration tips
+
+**_based on Typescript code snippets_**
+
 1. Update the way FeatureHub config is created:
 
 Old way: 
