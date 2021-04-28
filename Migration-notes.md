@@ -92,6 +92,7 @@ const fhClient = await fhConfig.newContext().userKey('foo')
          .country(StrategyAttributeCountryName.NewZealand)
          .device(StrategyAttributeDeviceName.Browser)
          .build();
+const color = fhClient.getString('SUBMIT_COLOR_BUTTON');
 ```
 
 4. Update the way Google Analytics is connected
