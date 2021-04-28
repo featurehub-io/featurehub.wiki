@@ -18,7 +18,7 @@ This version is backward compatible with the previous versions of the SDKs. We d
 - Service Accounts page has been renamed to the API Keys page. You will now be offered 2 types of keys. You can read about it [here](https://docs.featurehub.io/#_sdks)
 - Your existing keys will be automatically converted to the "Server eval keys".  
   
-## SDK's migration tips
+## SDKs migration tips
 
 **_based on Typescript code snippets_**
 
