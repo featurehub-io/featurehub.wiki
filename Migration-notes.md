@@ -57,8 +57,8 @@ const color = featureHubRepository.getString('SUBMIT_COLOR_BUTTON');
 New way: 
 
 ```typescript
-fhContext = await fhConfig.newContext().build(); 
-const color = fhContext.getString('SUBMIT_COLOR_BUTTON');
+const fhClient = await fhConfig.newContext().build(); 
+const color = fhClient.getString('SUBMIT_COLOR_BUTTON');
 ```
 
 Old way - react to incoming feature changes in real-time: 
@@ -70,7 +70,7 @@ Old way - react to incoming feature changes in real-time:
 
 New way - react to incoming feature changes in real-time: : 
 ```typescript
-   fhConfig.repository().feature('SUBMIT_COLOR_BUTTON').addListener(fs => {
+   fhClient.feature('SUBMIT_COLOR_BUTTON').addListener(fs => {
        this.setState({todos: this.state.todos.changeColor(fs.getString())});
    });
 ```
@@ -88,7 +88,7 @@ Old way:
 
 New way: 
 ```typescript
-fhConfig.newContext().userKey('foo')
+const fhClient = await fhConfig.newContext().userKey('foo')
          .country(StrategyAttributeCountryName.NewZealand)
          .device(StrategyAttributeDeviceName.Browser)
          .build();
@@ -105,7 +105,7 @@ featureHubRepository.addAnalyticCollector(new GoogleAnalyticsCollector('UA-1234'
 New way: 
 
 ```typescript
-fhConfig.repository().addAnalyticCollector(new GoogleAnalyticsCollector('UA-1234', '1234-5678-abcd-1234'));
+fhConfig.addAnalyticCollector(new GoogleAnalyticsCollector('UA-1234', '1234-5678-abcd-1234'));
 ```
 
 
