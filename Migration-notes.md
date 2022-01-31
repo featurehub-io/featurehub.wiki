@@ -7,8 +7,6 @@ FeatureHub now provides support for both client and server evaluated rollout str
 - Typescript Eventsource (2.x)
 - C# (2.x)
 
-_Go SDK is coming soon_ 
-
 New SDK versions require you to upgrade to the latest version (1.3.0) of the FeatureHub Party server (Includes FeatureHub Admin UI).
 
 This version is backward compatible with the previous versions of the SDKs. We do recommend to upgrade and update your code, however you can upgrade the FeatureHub Party server to the latest version and still use the older (1.x.x) SDK versions.
