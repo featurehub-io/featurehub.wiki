@@ -4,10 +4,11 @@ FeatureHub now provides support for both client and server evaluated rollout str
 
 - Java-Android (2.x)
 - Java-Jersey (2.x)
-- Typescript Eventsource (2.x)
+- Typescript Eventsource (2.x) - this is a deprecated package. Please use featurehub-javascript-client-sdk or featurehub-javascript-node-sdk from NPM. 
+ 
 - C# (2.x)
 
-New SDK versions require you to upgrade to the latest version (1.3.0) of the FeatureHub Party server (Includes FeatureHub Admin UI).
+New SDK versions require you to upgrade to the v1.3.0+ of the FeatureHub Party server (Includes FeatureHub Admin UI).
 
 This version is backward compatible with the previous versions of the SDKs. We do recommend to upgrade and update your code, however you can upgrade the FeatureHub Party server to the latest version and still use the older (1.x.x) SDK versions.
 
